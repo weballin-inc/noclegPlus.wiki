@@ -1,0 +1,1 @@
+> scenariusze, wyniki, zasady odbioru, linki do zgłoszonych błędów
