@@ -1,0 +1,1 @@
+> opis projektu, skład zespołu, linki do tablicy GitHub Projects, Issues i docs/
