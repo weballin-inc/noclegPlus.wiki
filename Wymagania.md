@@ -1,0 +1,1 @@
+> wymagania funkcjonalne i pozafunkcjonalne, historyjki lub linki do Issues
