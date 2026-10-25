@@ -1,0 +1,1 @@
+> architektura, model danych, integracje, linki do docs/
