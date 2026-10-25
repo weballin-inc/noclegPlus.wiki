@@ -1,0 +1,1 @@
+> sprinty dwutygodniowe, kamienie milowe, zjazdy, podział odpowiedzialności
