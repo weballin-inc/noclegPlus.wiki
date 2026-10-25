@@ -1,0 +1,1 @@
+> siedem zagadnień z warsztatu, każde z wariantami, argumentami, wyborem i imiennym wkładem
