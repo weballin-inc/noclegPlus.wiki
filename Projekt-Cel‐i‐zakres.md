@@ -1,0 +1,1 @@
+> problem, odbiorcy, cele, funkcje obowiązkowe, elementy wyłączone z zakresu
